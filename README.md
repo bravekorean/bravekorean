@@ -3,7 +3,7 @@
 <p align="center">안녕하세요, <strong>bravekorean</strong>입니다.</p>
 
 <p align="center">
-  <img src="https://render.gitanimals.org/farms/bravekorean" width="400" alt="bravekorean의 픽셀 동물 농장" />
+  <img src="./commit-pet.svg" width="400" alt="bravekorean의 Commit Pet 픽셀 고양이" />
 </p>
 
 <h2 align="center">Tech Stack</h2>
