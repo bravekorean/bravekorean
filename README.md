@@ -1,6 +1,4 @@
-<h1 align="center">작은 아이디어를 코드로 👋</h1>
-
-<p align="center">안녕하세요, <strong>bravekorean</strong>입니다.</p>
+<h1 align="center">Hello World 👋</h1>
 
 <p align="center">
   <img src="./commit-pet.svg" width="400" alt="bravekorean의 Commit Pet 픽셀 고양이" />
