@@ -25,7 +25,19 @@ jobs:
       - name: Render the cat from GitHub contributions
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: node src/generate.js --user bravekorean --species cat --out commit-pet.svg
+        run: |
+          node src/generate.js --user bravekorean --species cat --theme en --out commit-pet.svg
+          node <<'NODE'
+          const fs = require('node:fs');
+          const path = 'commit-pet.svg';
+          const moods = { Happy: '기분 좋음', Okay: '괜찮음', Hungry: '배고픔', Sick: '아픔' };
+          const svg = fs.readFileSync(path, 'utf8')
+            .replace(/\bLv ?(\d+)/g, '레벨 $1')
+            .replace(/\b(Happy|Okay|Hungry|Sick)(?=[<"])/g, (_, mood) => moods[mood])
+            .replace(/(\d+) streak　🌱 today (\d+)/, '$1일 연속　🌱 오늘 $2회')
+            .replace(/(\d+) contributions \(1y\)/, '최근 1년 기여 $1회');
+          fs.writeFileSync(path, svg);
+          NODE
       - uses: actions/upload-artifact@v4
         with:
           name: commit-pet
