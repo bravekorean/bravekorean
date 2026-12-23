@@ -1,7 +1,9 @@
 <h1 align="center">Hello World 👋</h1>
 
 <p align="center">
-  <img src="./commit-pet.svg" width="400" alt="bravekorean의 Commit Pet 픽셀 고양이" />
+  <a href="https://github.com/git-goods/gitanimals">
+    <img src="https://render.gitanimals.org/farms/bravekorean" width="450" alt="bravekorean의 GitAnimals 농장" />
+  </a>
 </p>
 
 <h2 align="center">Tech Stack</h2>
